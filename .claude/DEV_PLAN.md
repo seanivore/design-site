@@ -40,7 +40,7 @@ I thought that would be cool, even with something static but shapely and some co
   - Bauhaus Print Product Page `./projects/webflow-product-page.html`
 
 4. Solution-Oriented Fashion
-   Google Lens API Integration to Buy The Look
+   Personality styled looks you can find using Google Lens
   - Section 1 `./projects/summer-lookbook-part-1.html`
   - Section 2 `./projects/summer-lookbook-part-2.html`
   - Section 3 `./projects/summer-lookbook-part-3.html`
