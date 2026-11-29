@@ -1,0 +1,9 @@
+/* Self-hosted Adobe Fonts faces, served from cdn.august.style. Only the faces this site uses. */
+
+@font-face {
+    font-family: "freight-neo-pro";
+    src: url("https://cdn.august.style/media/fonts/freight-neo-pro/FreightNeoProBold-Regular.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}

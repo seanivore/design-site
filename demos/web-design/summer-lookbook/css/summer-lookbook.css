@@ -17,16 +17,6 @@
     --border-radius: 4px;
 }
 
-@font-face {
-    font-family: "gimlet-text-narrow", serif;
-    font-family: "vista-sans", sans-serif;
-    font-family: "agency-fb", sans-serif;
-    font-family: "freightneocnd-pro", sans-serif;
-    font-family: "freight-neo-pro", sans-serif;
-    font-family: "gothic-open-shaded", sans-serif;
-    src: url("https://use.typekit.net/yrt0pwo.css");
-}
-
 * {
     margin: 0;
     padding: 0;
