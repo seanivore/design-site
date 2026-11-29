@@ -51,8 +51,6 @@ document.addEventListener('DOMContentLoaded', function() {
                 return;
             }
             
-            // Simulate form submission
-            console.log('Form submitted:', { email, password });
             
             // Redirect to profile setup
             window.location.href = '/web-design/saas-landing/contact-sales';
