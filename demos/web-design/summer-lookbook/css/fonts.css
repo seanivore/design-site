@@ -2,7 +2,7 @@
 
 @font-face {
     font-family: "freight-neo-pro";
-    src: url("https://cdn.august.style/media/fonts/freight-neo-pro/FreightNeoProLight-Regular.woff2") format("woff2");
+    src: url("https://cdn.august.style/media/fonts/freight-neo-pro/FreightNeoProLight-Regular-v2.woff2") format("woff2");
     font-weight: 300;
     font-style: normal;
     font-display: swap;
@@ -10,7 +10,7 @@
 
 @font-face {
     font-family: "freight-neo-pro";
-    src: url("https://cdn.august.style/media/fonts/freight-neo-pro/FreightNeoProLight-Italic.woff2") format("woff2");
+    src: url("https://cdn.august.style/media/fonts/freight-neo-pro/FreightNeoProLight-Italic-v2.woff2") format("woff2");
     font-weight: 300;
     font-style: italic;
     font-display: swap;
@@ -18,7 +18,7 @@
 
 @font-face {
     font-family: "freight-neo-pro";
-    src: url("https://cdn.august.style/media/fonts/freight-neo-pro/FreightNeoProBook-Italic.woff2") format("woff2");
+    src: url("https://cdn.august.style/media/fonts/freight-neo-pro/FreightNeoProBook-Italic-v2.woff2") format("woff2");
     font-weight: 400;
     font-style: italic;
     font-display: swap;
@@ -26,7 +26,7 @@
 
 @font-face {
     font-family: "freight-neo-pro";
-    src: url("https://cdn.august.style/media/fonts/freight-neo-pro/FreightNeoProSemi-Italic.woff2") format("woff2");
+    src: url("https://cdn.august.style/media/fonts/freight-neo-pro/FreightNeoProSemi-Italic-v2.woff2") format("woff2");
     font-weight: 600;
     font-style: italic;
     font-display: swap;
@@ -34,7 +34,7 @@
 
 @font-face {
     font-family: "gimlet-text-narrow";
-    src: url("https://cdn.august.style/media/fonts/gimlet-text-narrow/GimletTextNarrow-Regular.woff2") format("woff2");
+    src: url("https://cdn.august.style/media/fonts/gimlet-text-narrow/GimletTextNarrow-Regular-v2.woff2") format("woff2");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
@@ -42,7 +42,7 @@
 
 @font-face {
     font-family: "gothic-open-shaded";
-    src: url("https://cdn.august.style/media/fonts/gothic-open-shaded/WTRGothicOpenShaded.woff2") format("woff2");
+    src: url("https://cdn.august.style/media/fonts/gothic-open-shaded/WTRGothicOpenShaded-v2.woff2") format("woff2");
     font-weight: 400;
     font-style: normal;
     font-display: swap;
