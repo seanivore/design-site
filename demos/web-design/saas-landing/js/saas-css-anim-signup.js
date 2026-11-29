@@ -64,8 +64,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const provider = this.classList.contains('google-btn') ? 'Google' : 
                            this.classList.contains('github-btn') ? 'GitHub' : 'Passkey';
             
-            console.log(`Authenticating with ${provider}`);
-            // In a real app, this would initiate OAuth flow or Passkey authentication
+            // In a real app, this would start the OAuth or passkey flow for `provider`
         });
     });
     
@@ -77,7 +76,6 @@ document.addEventListener('DOMContentLoaded', function() {
                 // Check if platform authenticator is available
                 const available = await PublicKeyCredential.isUserVerifyingPlatformAuthenticatorAvailable();
                 if (available) {
-                    console.log('Passkey authentication available');
                     // In a real app, this would start the WebAuthn flow
                 } else {
                     alert('Passkey authentication is not available on this device.');
