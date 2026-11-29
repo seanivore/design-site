@@ -24,7 +24,7 @@ Four static front-end demos, built in April 2025 with an AI design swarm: a SaaS
   - Static, framework-free HTML, CSS, and JS.
   - No build step.
   - Font Awesome loads from cdnjs.
-  - The SaaS and summer pages use Adobe Fonts.
+  - The SaaS and summer pages use Adobe fonts, self-hosted as WOFF2 on `cdn.august.style` and declared in each demo's `css/fonts.css`.
 
 ## Run Locally
 
