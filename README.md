@@ -48,7 +48,7 @@ cd demos && python3 -m http.server 8000
 
 ## Status
 
-Built in April 2025. The site that first hosted these, `design.august.style`, is retired. Its homepage, its other two pages, and its working files (`projects/`, `assets/`, `index.html`) are still in this repo and will be removed.
+Built in April 2025. The site that first hosted these, `design.august.style`, is retired. Its old demo addresses forward to the pages above, and its other pages and working files are no longer in this repo.
 
 ## Contact
 
